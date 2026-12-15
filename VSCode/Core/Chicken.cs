@@ -359,6 +359,10 @@ namespace TFModFortRiseVariantChicken
             false, false, true);
         player.Flash(60);
         level.Add(player);
+        // Le jeu ne lance le compte a rebours de l'etiquette du nom qu'a l'intro de la
+        // manche (VersusStart) : sans cet appel, un archer recree en pleine manche
+        // garde son nom au-dessus de la tete jusqu'a la fin.
+        player.Indicator?.OnIntroStart(true);
         Logger.Info($"[Chicken] le poulet {PlayerIndex} redevient archer");
       }
       catch (Exception e)
