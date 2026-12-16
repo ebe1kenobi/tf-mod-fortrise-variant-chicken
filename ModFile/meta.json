@@ -1,6 +1,6 @@
 {
   "name": "Chicken",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "ebe1.kenobi",
   "description": "Variant: a killed archer turns into a chicken that can still peck. A chicken that kills turns back into an archer.",
   "dll": "TFModFortRiseVariantChicken.dll",
